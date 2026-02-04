@@ -1,0 +1,87 @@
+### USER API
+### Create user
+
+POST http://localhost:3000/user-api/users
+Content-Type: application/json
+
+{
+    "username" : "Anurag",
+    "password" : "Anurag",
+    "age" : 20
+}
+
+### Read all users
+
+GET http://localhost:3000/user-api/users
+
+### Read user by ObjectID
+
+GET http://localhost:3000/user-api/users/697dbc7782ec13e9bd7f0301
+
+### Update user by ObjectID
+
+PUT http://localhost:3000/user-api/users/697dd73539774d58c36b19c5
+Content-Type: application/json
+
+{
+    "username" : "Manasa",
+    "password" : "Manasa",
+    "age" : 17
+}
+
+### Delete user by ObjectID
+DELETE http://localhost:3000/user-api/users/697dd73539774d58c36b19c5
+
+
+
+
+
+
+
+### PRODUCT API
+### Create product
+
+POST http://localhost:3000/product-api/products
+Content-Type: application/json
+
+{
+    "pid" : "100",
+    "productName" : "Phone",
+    "price" : 20000
+}
+
+### Read products
+
+GET http://localhost:3000/product-api/products
+
+### Read products by ObejctID
+
+GET http://localhost:3000/product-api/products/697dd143d8e421522d5e8e52
+
+### Update product by ObejctID
+ 
+PUT http://localhost:3000/product-api/products/697dd143d8e421522d5e8e52
+Content-Type: application/json
+
+{
+    "pid" : "100",
+    "productName" : "Laptop",
+    "price" : 50000
+}
+
+
+
+
+### User Authentication(login) request
+
+POST http://localhost:3000/user-api/auth
+Content-Type: application/json
+
+{
+    "username" : "Anurag",
+    "password" : "Anurag"
+}
+
+### Request for protected route
+
+GET http://localhost:3000/user-api/test
