@@ -1,0 +1,76 @@
+###read users
+GET http://127.0.0.1:3000/user-api/users
+
+###add user
+
+POST http://127.0.0.1:3000/user-api/users
+Content-Type: application/json
+
+{
+    "id":200,
+    "name":"vikas",
+    "age":22
+}
+
+###update user
+
+PUT http://127.0.0.1:3000/user-api/users
+Content-Type: application/json
+
+{
+    "id":200,
+    "name":"vikas kumar",
+    "age":19
+}
+
+###get user by id
+
+GET http://127.0.0.1:3000/user-api/users/200
+
+###delete user
+
+DELETE http://127.0.0.1:3000/user-api/users/200
+
+
+
+
+//Products API
+###read products
+
+GET http://127.0.0.1:3000/product-api/products
+
+###get product by id
+
+GET http://127.0.0.1:3000/product-api/product-id/200
+
+###get product by brand
+
+GET http://127.0.0.1:3000/product-api/product-brand/SONY
+
+###add product
+
+POST http://127.0.0.1:3000/product-api/products
+Content-Type: application/json
+
+{
+    "productId": 200,
+    "name": "TV",
+    "price": 3000,
+    "brand": "SONY"
+}
+
+###update product
+
+PUT http://127.0.0.1:3000/product-api/products/200
+Content-Type: application/json
+
+{
+    "productId": 200,
+    "name": "AC",
+    "price": 1500,
+    "brand": "LLOYD"
+}
+
+###delete product
+
+DELETE http://127.0.0.1:3000/product-api/products/200
